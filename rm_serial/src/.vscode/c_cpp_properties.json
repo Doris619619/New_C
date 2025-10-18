@@ -1,0 +1,49 @@
+{
+  "configurations": [
+    {
+      "browse": {
+        "databaseFilename": "${default}",
+        "limitSymbolsToIncludedHeaders": false
+      },
+      "includePath": [
+        "/home/nvida2/Downloads/pb2025_infantry_ws/install/standard_robot_pp_ros2/include/**",
+        "/home/nvida2/Downloads/pb2025_infantry_ws/install/rmoss_cam/include/**",
+        "/home/nvida2/Downloads/pb2025_infantry_ws/install/rmoss_util/include/**",
+        "/home/nvida2/Downloads/pb2025_infantry_ws/install/projectile_motion/include/**",
+        "/home/nvida2/Downloads/pb2025_infantry_ws/install/rmoss_projectile_motion/include/**",
+        "/home/nvida2/Downloads/pb2025_infantry_ws/install/rmoss_base/include/**",
+        "/home/nvida2/Downloads/pb2025_infantry_ws/install/rmoss_interfaces/include/**",
+        "/home/nvida2/Downloads/pb2025_infantry_ws/install/rm_serial/include/**",
+        "/home/nvida2/Downloads/pb2025_infantry_ws/install/rm_utils/include/**",
+        "/home/nvida2/Downloads/pb2025_infantry_ws/install/rm_serial_ext/include/**",
+        "/home/nvida2/Downloads/pb2025_infantry_ws/install/rm_decision_interfaces/include/**",
+        "/home/nvida2/Downloads/pb2025_infantry_ws/install/pb_rm_interfaces/include/**",
+        "/home/nvida2/Downloads/pb2025_infantry_ws/install/armor_tracker/include/**",
+        "/home/nvida2/Downloads/pb2025_infantry_ws/install/armor_detector_openvino/include/**",
+        "/home/nvida2/Downloads/pb2025_infantry_ws/install/armor_detector_opencv/include/**",
+        "/home/nvida2/Downloads/pb2025_infantry_ws/install/auto_aim_interfaces/include/**",
+        "/opt/ros/humble/include/**",
+        "/home/nvida2/Downloads/pb2025_infantry_ws/src/dependencies/rmoss_core/rmoss_base/include/**",
+        "/home/nvida2/Downloads/pb2025_infantry_ws/src/dependencies/rmoss_core/rmoss_cam/include/**",
+        "/home/nvida2/Downloads/pb2025_infantry_ws/src/dependencies/rmoss_core/rmoss_projectile_motion/include/**",
+        "/home/nvida2/Downloads/pb2025_infantry_ws/src/dependencies/rmoss_core/rmoss_util/include/**",
+        "/home/nvida2/Downloads/pb2025_infantry_ws/src/pb2025_rm_vision/armor_detector_opencv/include/**",
+        "/home/nvida2/Downloads/pb2025_infantry_ws/src/pb2025_rm_vision/armor_detector_openvino/include/**",
+        "/home/nvida2/Downloads/pb2025_infantry_ws/src/pb2025_rm_vision/armor_tracker/include/**",
+        "/home/nvida2/Downloads/pb2025_infantry_ws/src/pb2025_rm_vision/projectile_motion/include/**",
+        "/home/nvida2/Downloads/pb2025_infantry_ws/src/rm_serial/include/**",
+        "/home/nvida2/Downloads/pb2025_infantry_ws/src/rm_serial_ext/include/**",
+        "/home/nvida2/Downloads/pb2025_infantry_ws/src/rm_utils/include/**",
+        "/home/nvida2/Downloads/pb2025_infantry_ws/src/standard_robot_pp_ros2/include/**",
+        "/home/nvida2/Downloads/pb2025_infantry_ws/src/tools/rosbag2_composable_recorder/include/**",
+        "/usr/include/**"
+      ],
+      "name": "ROS",
+      "intelliSenseMode": "gcc-x64",
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "gnu11",
+      "cppStandard": "c++14"
+    }
+  ],
+  "version": 4
+}

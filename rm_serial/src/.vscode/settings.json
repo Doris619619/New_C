@@ -1,0 +1,34 @@
+{
+    "python.autoComplete.extraPaths": [
+        "/home/nvida2/Downloads/pb2025_infantry_ws/build/teleop_gimbal_keyboard",
+        "/home/nvida2/Downloads/pb2025_infantry_ws/install/teleop_gimbal_keyboard/lib/python3.10/site-packages",
+        "/home/nvida2/Downloads/pb2025_infantry_ws/build/sdformat_tools",
+        "/home/nvida2/Downloads/pb2025_infantry_ws/install/sdformat_tools/lib/python3.10/site-packages",
+        "/home/nvida2/Downloads/pb2025_infantry_ws/install/rmoss_interfaces/local/lib/python3.10/dist-packages",
+        "/home/nvida2/Downloads/pb2025_infantry_ws/install/rm_decision_interfaces/local/lib/python3.10/dist-packages",
+        "/home/nvida2/Downloads/pb2025_infantry_ws/install/pb_rm_interfaces/local/lib/python3.10/dist-packages",
+        "/home/nvida2/Downloads/pb2025_infantry_ws/build/joint_state_publisher_gui",
+        "/home/nvida2/Downloads/pb2025_infantry_ws/install/joint_state_publisher_gui/lib/python3.10/site-packages",
+        "/home/nvida2/Downloads/pb2025_infantry_ws/build/joint_state_publisher",
+        "/home/nvida2/Downloads/pb2025_infantry_ws/install/joint_state_publisher/lib/python3.10/site-packages",
+        "/home/nvida2/Downloads/pb2025_infantry_ws/install/auto_aim_interfaces/local/lib/python3.10/dist-packages",
+        "/opt/ros/humble/lib/python3.10/site-packages",
+        "/opt/ros/humble/local/lib/python3.10/dist-packages"
+    ],
+    "python.analysis.extraPaths": [
+        "/home/nvida2/Downloads/pb2025_infantry_ws/build/teleop_gimbal_keyboard",
+        "/home/nvida2/Downloads/pb2025_infantry_ws/install/teleop_gimbal_keyboard/lib/python3.10/site-packages",
+        "/home/nvida2/Downloads/pb2025_infantry_ws/build/sdformat_tools",
+        "/home/nvida2/Downloads/pb2025_infantry_ws/install/sdformat_tools/lib/python3.10/site-packages",
+        "/home/nvida2/Downloads/pb2025_infantry_ws/install/rmoss_interfaces/local/lib/python3.10/dist-packages",
+        "/home/nvida2/Downloads/pb2025_infantry_ws/install/rm_decision_interfaces/local/lib/python3.10/dist-packages",
+        "/home/nvida2/Downloads/pb2025_infantry_ws/install/pb_rm_interfaces/local/lib/python3.10/dist-packages",
+        "/home/nvida2/Downloads/pb2025_infantry_ws/build/joint_state_publisher_gui",
+        "/home/nvida2/Downloads/pb2025_infantry_ws/install/joint_state_publisher_gui/lib/python3.10/site-packages",
+        "/home/nvida2/Downloads/pb2025_infantry_ws/build/joint_state_publisher",
+        "/home/nvida2/Downloads/pb2025_infantry_ws/install/joint_state_publisher/lib/python3.10/site-packages",
+        "/home/nvida2/Downloads/pb2025_infantry_ws/install/auto_aim_interfaces/local/lib/python3.10/dist-packages",
+        "/opt/ros/humble/lib/python3.10/site-packages",
+        "/opt/ros/humble/local/lib/python3.10/dist-packages"
+    ]
+}
