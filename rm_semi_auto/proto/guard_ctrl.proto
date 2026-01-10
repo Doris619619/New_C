@@ -1,0 +1,6 @@
+syntax = "proto3";
+
+message GuardCtrlCommand {
+  uint32 command_id = 1;  // 0=无效，1..10 对应枚举表【通信手册里面的原文】
+}
+
